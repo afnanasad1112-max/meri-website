@@ -1,31 +1,29 @@
 <html>
-    <head>
-        <title>login Page</title>
-    </head>
-    <body style="text -aligen:center; font-family:Arial;">
-        <h2>login</h2>
+<head>
+<title>Login Page</title>
+</head>
+<body style="text-align:center;">
 
+<h2>Login</h2>
 
-        <form onsubmit="return checklogin()">
-            <label>email</label><br />
-            <input id="email" type"email" placeholder="Enter your email" /><br /><br />
+email<br>
+<input id="email" type="text"><br><br>
 
+password<br>
+<input id="password" type="password"><br><br>
 
-            <label>password</label><br />
-            <input id="password" type="password" placeholder"Enter your password" /><br /><br />
+<button onclick="checklogin()">login</button>
 
-            <button type="submit">login</button>
-        </form>
+<div id="welcome" hidden>
+  <img src="pm_1795771020953_cmp.jpg" width="200">
+  <h1>Welcome Afnan Rajpoot!</h1>
+</div>
 
-        <div id="welcome" style="disply:none; margin-top:20px;">
-            <img src="pm_1795771020953_cmp.jpg width="200" style="border-radius:50%;">
-            <h1>Welcome Afnan Rajpoot</h1>
-        </div>
-        <script>
-            function checklogin() {
-                    document.getElementByld("welcome").style.display = "block";
-                return false;
-            }
-        </script>
-    </body>
-    </html
+<script>
+function checklogin() {
+  document.getElementById("welcome").hidden = false;
+}
+</script>
+
+</body>
+</html>
