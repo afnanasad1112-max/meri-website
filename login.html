@@ -6,15 +6,21 @@
         <h2>login</h2>
 
 
-        <form>
+        <form onsubmit="return checklogin()">
             <label>email</label><br />
-            <input type"email" placeholder="Enter yourr email" /><br /><br />
+            <input id="email" type"email" placeholder="Enter your email" /><br /><br />
 
 
             <label>password</label><br />
-            <input type="password" placeholder"Enter your password" /><br /><br />
+            <input id="password" type="password" placeholder"Enter your password" /><br /><br />
 
             <button type="submit">login</button>
         </form>
+        <script>
+            function checklogin() {
+                    alert("Welcome Afnan Rajpoot!");
+                return false;
+            }
+        </script>
     </body>
     </html>
