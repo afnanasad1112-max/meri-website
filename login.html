@@ -2,28 +2,17 @@
 <head>
 <title>Login Page</title>
 </head>
-<body style="text-align:center;">
-
+<body>
 <h2>Login</h2>
 
-email<br>
-<input id="email" type="text"><br><br>
+<form>
+<label>Email:</label><br />
+<input type="email" placeholder="Enter your email" /><br /><br />
 
-password<br>
-<input id="password" type="password"><br><br>
+<label>Password:</label><br />
+<input type="password" placeholder="Enter your password" /><br /><br />
 
-<button onclick="checklogin()">login</button>
-
-<div id="welcome" hidden>
-  <img src="pm_1795771020953_cmp.jpg" width="200">
-  <h1>Welcome Afnan Rajpoot!</h1>
-</div>
-
-<script>
-function checklogin() {
-  document.getElementById("welcome").hidden = false;
-}
-</script>
-
+<button type="submit">Login</button>
+</form>
 </body>
 </html>
